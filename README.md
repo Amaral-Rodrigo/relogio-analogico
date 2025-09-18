@@ -18,24 +18,10 @@ Você pode visualizar o projeto em funcionamento através do GitHub Pages. Basta
 
 ➡️ **[Acessar o Relógio Analógico](https://amaral-rodrigo.github.io/relogio-analogico/)**
 
-## 💻 Como Rodar Localmente
-
-Se você deseja explorar o código ou fazer suas próprias modificações, siga estes passos:
-
-1.  Clone o repositório para o seu computador:
-    ```bash
-    git clone [https://github.com/Amaral-Rodrigo/relogio-analogico.git](https://github.com/Amaral-Rodrigo/relogio-analogico.git)
-    ```
-
-2.  Navegue até o diretório do projeto:
-    ```bash
-    cd relogio-analogico
-    ```
-
-3.  Abra o arquivo `index.html` em seu navegador de preferência.
 
 ## ✒️ Autor
 
 * **Rodrigo Amaral** - [GitHub](https://github.com/Amaral-Rodrigo)
 
 ---
+
